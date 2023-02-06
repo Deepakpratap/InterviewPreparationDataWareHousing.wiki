@@ -46,3 +46,21 @@ Answer: A data warehouse and a data mart are both used for storing, managing, an
 **_Functionality_**: A data warehouse is typically used for more complex analysis and reporting, whereas data marts are often used for simpler analysis and reporting tasks.
 
 In summary, data warehouses are designed for large-scale, cross-functional data analysis, while data marts are designed for more focused and department-specific analysis.
+
+**Q. Which is better snowflake schema or star schema ?**
+
+Answer : The choice between a Snowflake schema and a Star schema depends on the specific needs and requirements of the organization and its data warehousing system. There is no one-size-fits-all answer as to which is "better."
+
+**Star schema:**
+
+* Is simple and easy to understand, with a clear structure for querying and analyzing data.
+* Is efficient for retrieving data for simple and straightforward reports, as it minimizes the number of joins required to access data.
+* Can become complex when dealing with large amounts of data, as the number of dimension tables can grow rapidly.
+
+**Snowflake schema:**
+
+* Is more normalized, with a more complex structure that reduces data redundancy and increases data integrity.
+* Is more flexible and scalable than a Star schema, as it allows for the inclusion of more detail in the dimensions and facts tables.
+* Can be less efficient for retrieving data than a Star schema, as it requires more joins and is therefore more complex to query.
+
+   Ultimately, the choice between a Snowflake schema and a Star schema depends on the specific needs of the organization and its data warehousing system. If data integrity and flexibility are important, a Snowflake schema may be a better choice. If performance and simplicity are key, a Star schema may be more appropriate.
