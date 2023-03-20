@@ -80,3 +80,19 @@ Surrogate keys are used for several purposes in data warehousing and database de
 **To support incremental loading**: When loading data incrementally into a data warehouse, a surrogate key can be used to track changes in the source data and maintain the relationships between tables.
 
 In summary, a surrogate key is a useful tool in data warehousing and database design, as it provides a way to ensure data integrity, simplify relationships, improve query performance, and support incremental loading.
+
+**Q. Incremental loading strategies in SQL.**
+
+**Ans :** Incremental loading is a technique used in ETL (Extract, Transform, Load) processes to update the data warehouse with only the changes made to the source system since the last update. This approach is more efficient than full-loading the entire dataset each time as it reduces the processing time, resource usage, and network bandwidth requirements.
+
+There are different strategies for implementing incremental loading in ETL processes, including:
+
+**Full-Incremental**: In this strategy, the initial load is a full load of all the data. After that, each subsequent load only brings in the incremental changes since the last load.
+
+**Delta Loading**: In this strategy, only the changes or deltas made to the source data since the last load are extracted and transformed, and then loaded into the data warehouse.
+
+**Time-Stamp Based**: In this strategy, a timestamp column in the source data is used to identify and extract only the records that have been updated or inserted since the last load.
+
+**Change Data Capture (CDC)**: CDC is a method used to capture only the changes made to the source data. It identifies and extracts only the rows that have been modified since the last load, and then updates or inserts them into the data warehouse.
+
+Each incremental loading strategy has its benefits and drawbacks, and the choice of strategy depends on various factors, including the volume of data, frequency of changes, the complexity of the transformation logic, and available resources.
