@@ -138,3 +138,27 @@ The key differences between Synapse SQL Pool and Synapse Serverless are:
 **Use cases**: Synapse SQL Pool is best suited for large-scale data warehousing, reporting, and analytics, while Synapse Serverless is best suited for ad-hoc querying, data exploration, and testing.
 
 In summary, Synapse SQL Pool is a dedicated data warehousing solution designed for high-performance querying and processing of large datasets, while Synapse Serverless is a pay-as-you-go querying service designed for ad-hoc querying and processing of data without any infrastructure provisioning.
+
+**Q. Delta lake architecture in databricks**
+
+Ans: Delta Lake is an open-source storage layer that runs on top of Apache Spark, designed to provide reliable data processing and management capabilities for big data workloads. Delta Lake supports ACID (Atomicity, Consistency, Isolation, and Durability) transactions, schema enforcement, and versioning of data.
+
+Delta Lake architecture includes the following components:
+
+**Delta Lake tables**: Delta Lake tables are the primary data storage objects in the Delta Lake architecture. Delta Lake tables store data in parquet format and are partitioned, enabling efficient data processing.
+
+**Delta Lake Transaction log**: Delta Lake transaction log records all data modifications made to Delta Lake tables, including inserts, updates, and deletes. It enables Delta Lake to provide ACID transactions for data modifications, ensuring data consistency and durability.
+
+**Metadata**: Delta Lake stores metadata about Delta Lake tables and transactions in a metastore, which enables query optimization and data discovery.
+
+**Streaming**: Delta Lake supports real-time data processing with streaming data ingestion using Apache Spark Structured Streaming.
+
+**Data validation and schema enforcement**: Delta Lake provides data validation and schema enforcement capabilities, ensuring data quality and consistency.
+
+**Time travel**: Delta Lake supports time travel, which enables queries to access a snapshot of data at a specific point in time, making it easy to analyze and compare data across different time periods.
+
+In summary, Delta Lake architecture in Databricks is a storage layer designed to provide reliable, high-performance data processing and management capabilities for big data workloads. It provides ACID transactions, schema enforcement, versioning, metadata management, and time travel, making it a powerful solution for managing and processing big data in a scalable and reliable manner.
+
+
+
+
