@@ -96,3 +96,21 @@ There are different strategies for implementing incremental loading in ETL proce
 **Change Data Capture (CDC)**: CDC is a method used to capture only the changes made to the source data. It identifies and extracts only the rows that have been modified since the last load, and then updates or inserts them into the data warehouse.
 
 Each incremental loading strategy has its benefits and drawbacks, and the choice of strategy depends on various factors, including the volume of data, frequency of changes, the complexity of the transformation logic, and available resources.
+
+**Q. What is Synapse SQL DWH Architecture and how it differs from legacy sql server ?**
+
+Ans : Azure Synapse Analytics is a cloud-based analytics service that offers a unified experience for big data and data warehousing workloads. Synapse SQL is the data warehousing component of Synapse Analytics, which is built on a distributed architecture and differs from the legacy SQL Server in several ways.
+
+Here are some key differences between Synapse SQL and legacy SQL Server architecture:
+
+**Distributed architecture:** Synapse SQL is built on a distributed architecture that allows it to scale out horizontally across multiple nodes to handle large datasets and complex workloads. In contrast, legacy SQL Server is designed for a single server or a limited number of servers.
+
+**Separation of storage and compute:** Synapse SQL separates storage and compute, allowing users to independently scale their storage and compute resources based on their needs. This architecture provides more flexibility and cost optimization than legacy SQL Server, where storage and compute are tightly coupled.
+
+**Columnar storage:** Synapse SQL uses a columnar storage format to optimize query performance and reduce storage costs. Columnar storage allows for efficient compression and query processing of large datasets, which is not available in legacy SQL Server.
+
+**Integration with Azure services:** Synapse SQL integrates with various Azure services, such as Azure Data Factory, Azure Databricks, and Power BI, to provide a comprehensive analytics solution. In contrast, legacy SQL Server is designed to work with on-premises infrastructure and has limited integration capabilities with cloud services.
+
+**Security and compliance:** Synapse SQL offers advanced security and compliance features, such as row-level security, data masking, and encryption, to ensure data privacy and protection. These features are not available in legacy SQL Server or require additional configuration and customization.
+
+Overall, Synapse SQL offers a modern, scalable, and cost-effective solution for data warehousing and analytics workloads, which is not available in legacy SQL Server.
